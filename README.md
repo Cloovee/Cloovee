@@ -1,11 +1,6 @@
 
 <div align="center">
-
-  <img src="./assets/banner (2).jpg" width="50%" />
-
-  <h2>Hi, I'm Cloovee ♡</h2>
-  <h3>Full Stack Developer</h3>
-
+  <img src="./assets/banner.png" width="100%" />
 </div>
 
 ---
@@ -38,17 +33,20 @@ Software Engineering Student.
 
 ---
 
+
 ## ♡ GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Cloovee&show_icons=true&hide_border=true&bg_color=25232A&title_color=D8A7B1&icon_color=E8C4CB&text_color=E8DDE2" />
+<img width="85%" src="https://github-readme-stats.vercel.app/api?username=Cloovee&show_icons=true&hide_border=true&bg_color=25232A&title_color=D8A7B1&icon_color=E8C4CB&text_color=E8DDE2" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cloovee&layout=compact&hide_border=true&bg_color=25232A&title_color=D8A7B1&text_color=E8DDE2" />
+<br/><br/>
 
-<br/>
+<img width="85%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cloovee&layout=compact&hide_border=true&bg_color=25232A&title_color=D8A7B1&text_color=E8DDE2" />
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Cloovee&theme=dark&hide_border=true&background=25232A&ring=D8A7B1&fire=E8C4CB&currStreakLabel=D8A7B1&sideLabels=CBB8C0&dates=9B8991" />
+<br/><br/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=Cloovee&theme=dark&hide_border=true&background=25232A&ring=D8A7B1&fire=E8C4CB&currStreakLabel=D8A7B1&sideLabels=CBB8C0&dates=9B8991" />
 
 </div>
 
