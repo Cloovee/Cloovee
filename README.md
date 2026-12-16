@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <img src="./assets/banner.png" width="100%" />
+  <img src="./assets/banner.jpg" width="100%" />
 
   <h2>Hi, I'm Cloovee ♡</h2>
   <h3>Full Stack Developer</h3>
