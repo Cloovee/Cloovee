@@ -5,10 +5,6 @@
 </p><div align="center">
 
 <p align="center">
-  <img src="./assets/banner.png" width="100%" alt="banner" />
-</p>
-
-<p align="center">
   <img src="./assets/h-about.svg" width="420" />
 </p>
 
